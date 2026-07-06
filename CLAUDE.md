@@ -1,0 +1,65 @@
+# CLAUDE.md
+
+Guidance for AI assistants (and humans) working in this repository.
+
+## Current status
+
+> **This repository is currently empty** — no source code, build files, or
+> commits exist yet as of the initial version of this document. The sections
+> below capture what is already known (repository identity and git workflow)
+> and provide a scaffold to fill in as the codebase takes shape.
+>
+> **When you add code, update this file** so it accurately describes the real
+> structure, tooling, and conventions. Delete this status block once the
+> project has meaningful content.
+
+## Repository
+
+- **Name:** `AI-Figure-`
+- **Remote:** `cocozini/AI-Figure-` on GitHub
+- **Default branch:** _not yet established_ (no commits pushed yet)
+
+The name suggests an AI-related project (possibly figure/image generation or a
+"figure it out" AI tool). Confirm the actual purpose and record it here once the
+first code lands.
+
+## Git & branch workflow
+
+- Do development work on a dedicated feature branch, not directly on the
+  default branch.
+- Use descriptive, imperative commit messages (e.g. "Add image upload endpoint").
+- Push with `git push -u origin <branch-name>`.
+- Open a pull request only when explicitly requested.
+
+## Project structure
+
+_To be documented._ Once source files exist, describe the top-level layout —
+where application code, tests, configuration, and assets live — so an assistant
+can navigate the project without re-discovering it each time.
+
+```
+(no files yet)
+```
+
+## Development workflow
+
+_To be documented._ Record the commands that matter most, for example:
+
+- **Install dependencies:** _TBD_
+- **Run locally:** _TBD_
+- **Run tests:** _TBD_
+- **Lint / format:** _TBD_
+- **Build:** _TBD_
+
+## Conventions
+
+_To be documented._ Capture language/framework choices, code style, naming
+patterns, directory conventions, and anything an assistant should follow to make
+changes that match the rest of the codebase.
+
+## Notes for AI assistants
+
+- This file is the source of truth for how to work here — keep it in sync with
+  the code as the project evolves.
+- If something in this file contradicts what you observe in the repository,
+  trust the repository and update this file.
