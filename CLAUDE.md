@@ -33,23 +33,20 @@ first code lands.
 
 ## Project structure
 
-_To be documented._ Once source files exist, describe the top-level layout —
-where application code, tests, configuration, and assets live — so an assistant
-can navigate the project without re-discovering it each time.
-
 ```
-(no files yet)
+scripts/
+  setup-video-use.sh   # installs browser-use/video-use as a Claude Code skill
 ```
 
 ## Development workflow
 
-_To be documented._ Record the commands that matter most, for example:
-
-- **Install dependencies:** _TBD_
-- **Run locally:** _TBD_
-- **Run tests:** _TBD_
-- **Lint / format:** _TBD_
-- **Build:** _TBD_
+- **Set up video-use (video editing skill):** `bash scripts/setup-video-use.sh`
+  - Clones https://github.com/browser-use/video-use to `~/Developer/video-use`,
+    installs its Python deps (uv or pip), installs `ffmpeg`, and symlinks the
+    repo into `~/.claude/skills/video-use` so Claude Code discovers the skill.
+  - Transcription needs an ElevenLabs API key in
+    `~/Developer/video-use/.env` (`ELEVENLABS_API_KEY=...`). Never commit it.
+  - The script is idempotent; re-run it after a fresh container start.
 
 ## Conventions
 
